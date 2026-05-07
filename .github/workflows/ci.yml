@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main, devel]
+  pull_request:
+    branches: [main, devel]
+
+jobs:
+  build_and_test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ros_distro: [jazzy, kilted, rolling]
+    container:
+      image: ros:${{ matrix.ros_distro }}
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ros_ws/src/flexbe_ros2_control
+
+      - name: Clone flexbe_behavior_engine
+        run: |
+          git clone --depth 1 -b ros2-devel \
+            https://github.com/flexbe/flexbe_behavior_engine.git \
+            ros_ws/src/flexbe_behavior_engine
+
+      - name: Install dependencies via rosdep
+        run: |
+          apt-get update -qq
+          rosdep update --rosdistro=$ROS_DISTRO
+          rosdep install --from-paths ros_ws/src --ignore-src -r -y
+
+      - name: Build
+        working-directory: ros_ws
+        run: |
+          . /opt/ros/$ROS_DISTRO/setup.sh
+          colcon build --symlink-install --packages-up-to flexbe_ros2_control
+
+      - name: Test
+        working-directory: ros_ws
+        run: |
+          . /opt/ros/$ROS_DISTRO/setup.sh
+          . install/setup.sh
+          colcon test \
+            --packages-select flexbe_ros2_control_flexbe_states \
+            --event-handlers=console_cohesion+
+          colcon test-result --verbose

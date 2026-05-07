@@ -1,0 +1,37 @@
+# ROS 2 / colcon workspace artifacts
+build/
+install/
+log/
+.colcon/
+
+# Python bytecode and package metadata
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Python test, lint, and coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# C/C++ build byproducts
+*.o
+*.so
+*.a
+
+# Editor and OS files
+.DS_Store
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local agent/tooling state
+.codex

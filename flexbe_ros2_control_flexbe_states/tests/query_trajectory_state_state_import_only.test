@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.query_trajectory_state_state
+class: QueryTrajectoryStateState
+
+import_only: true

@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.follow_joint_trajectory_state
+class: FollowJointTrajectoryState
+
+import_only: true

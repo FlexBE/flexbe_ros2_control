@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.point_head_state
+class: PointHeadState
+
+import_only: true

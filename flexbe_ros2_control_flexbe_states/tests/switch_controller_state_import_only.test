@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.switch_controller_state
+class: SwitchControllerState
+
+import_only: true

@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.list_hardware_interfaces_state
+class: ListHardwareInterfacesState
+
+import_only: true

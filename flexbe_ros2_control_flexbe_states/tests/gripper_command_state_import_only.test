@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.gripper_command_state
+class: GripperCommandState
+
+import_only: true

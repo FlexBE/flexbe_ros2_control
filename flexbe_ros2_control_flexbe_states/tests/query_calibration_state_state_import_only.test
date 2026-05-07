@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.query_calibration_state_state
+class: QueryCalibrationStateState
+
+import_only: true

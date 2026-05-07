@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.execute_motion_primitive_sequence_state
+class: ExecuteMotionPrimitiveSequenceState
+
+import_only: true

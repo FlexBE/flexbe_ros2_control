@@ -1,0 +1,13 @@
+path: flexbe_ros2_control_flexbe_states.load_controller_state
+class: LoadControllerState
+
+import_only: false
+
+params:
+    wait_duration: 0.1
+    timeout: 5.0
+
+input:
+    controller_name: test_controller
+
+outcome: unavailable

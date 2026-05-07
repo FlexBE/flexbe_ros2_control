@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.list_controllers_state
+class: ListControllersState
+
+import_only: true

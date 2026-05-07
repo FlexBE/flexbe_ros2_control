@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.set_hardware_component_state_state
+class: SetHardwareComponentStateState
+
+import_only: true

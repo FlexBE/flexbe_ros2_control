@@ -1,0 +1,10 @@
+path: flexbe_ros2_control_flexbe_states.query_controller_state_state
+class: QueryControllerStateState
+
+import_only: false
+
+params:
+    wait_duration: 0.5
+    timeout: 5.0
+
+outcome: failed

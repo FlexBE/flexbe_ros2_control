@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.load_controller_state
+class: LoadControllerState
+
+import_only: true

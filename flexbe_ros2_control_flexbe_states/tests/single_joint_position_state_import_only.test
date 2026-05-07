@@ -1,0 +1,4 @@
+path: flexbe_ros2_control_flexbe_states.single_joint_position_state
+class: SingleJointPositionState
+
+import_only: true
